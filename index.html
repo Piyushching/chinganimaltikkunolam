@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Animal Care Awareness Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f2f4f7;
+        }
+
+        header {
+            background-color: #2ecc71;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        nav {
+            background-color: #27ae60;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 12px;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 14px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+            animation: fadeIn 1s ease-out;
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #34495e;
+        }
+
+        .animal-img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-top: 15px;
+            animation: zoomIn 1.2s ease-out;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #2ecc71;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #27ae60;
+        }
+
+        footer {
+            background-color: #2ecc71;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        /* Simple Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Animal Care Awareness Project</h1>
+    <p>Action Plan to Help Street Animals 🐶🐱</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#week1">Week 1</a>
+    <a href="#week2">Week 2</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<!-- About Section -->
+<section id="about">
+    <div class="card">
+        <h2>About This Project</h2>
+        <img class="animal-img" 
+            src="https://images.pexels.com/photos/46024/pexels-photo-46024.jpeg"
+            alt="Street Dog">
+        <p>
+            This website presents my action plan to spread awareness about caring for street animals.
+            The main aim of this project is to educate people and encourage them to help animals in need.
+        </p>
+
+        <p>
+            As part of this initiative, I have enrolled with
+            <strong>CUPA (Compassion Unlimited Plus Action)</strong>.
+            I have not received any updates from them so far, but I am sure that I will receive updates soon
+            and get opportunities to help animals in real projects.
+        </p>
+
+        <img class="animal-img"
+            src="https://images.pexels.com/photos/145939/pexels-photo-145939.jpeg"
+            alt="Street Cat">
+    </div>
+</section>
+
+<!-- Week 1 Section -->
+<section id="week1">
+    <div class="card">
+        <h2>Week 1 (Aug 15 – Aug 20)</h2>
+
+        <p><span class="label">Target:</span><br>
+        Within the next three months, I will put up 10 posters about how to take care of animals.</p>
+        
+        <img class="animal-img"
+            src="https://images.pexels.com/photos/1170986/pexels-photo-1170986.jpeg"
+            alt="Poster About Animals">
+
+        <p><span class="label">Action Taken:</span><br>
+        I created a poster about street animals.</p>
+
+        <p><span class="label">Reflection:</span><br>
+        I need to be more persistent because I often think I can do it later. On the positive side,
+        I did spread awareness.</p>
+
+        <p><span class="label">Did I achieve my target?</span><br>
+        No, but I put up one poster.</p>
+
+        <p><span class="label">Next Steps:</span><br>
+        Keep continuing and find people who care about animals to help me.</p>
+    </div>
+</section>
+
+<!-- Week 2 Section -->
+<section id="week2">
+    <div class="card">
+        <h2>Week 2</h2>
+
+        <p><span class="label">Target:</span><br>
+        To understand people’s opinions about helping street animals.</p>
+
+        <img class="animal-img"
+            src="https://images.pexels.com/photos/4587995/pexels-photo-4587995.jpeg"
+            alt="Street Dog Sitting">
+
+        <p><span class="label">Action Taken:</span><br>
+        I reused the poster and conducted surveys. Most people were not very bothered.</p>
+
+        <p><span class="label">Reflection:</span><br>
+        I realized not everyone feels the same way about street animals.</p>
+
+        <p><span class="label">Did I achieve my target?</span><br>
+        No.</p>
+
+        <p><span class="label">Next Steps:</span><br>
+        I need to find people who care and work together with them.</p>
+    </div>
+</section>
+
+<!-- Feedback Section -->
+<section id="feedback">
+    <div class="card">
+        <h2>Feedback</h2>
+        <p>We would love to hear your thoughts and suggestions!</p>
+
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your Name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Your Email">
+
+            <label for="message">Feedback:</label>
+            <textarea id="message" name="message" rows="6" placeholder="Write your feedback here..."></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Animal Care Action Plan</p>
+</footer>
+
+</body>
+</html>
